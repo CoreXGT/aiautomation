@@ -26,10 +26,8 @@ public class TextUtilTest {
     @Test
     public void p_palindrome() {
         System.out.println("positif test palindrome");
-        // TextUtil.isPalindrome("racecar");
         boolean hasil = TextUtil.isPalindrome("katak");
         Assert.assertTrue(hasil, "kata 'katak' adalah palindrome");
-        // System.out.println("Hasil test positif palindrome: " + hasil);
     }
 
     @Test
